@@ -1,0 +1,67 @@
+Copyright © 2026 Roxy. All rights reserved.
+
+
+JA
+
+Vtuber Generator 利用条件
+
+本条件は、本プロジェクトのソースコード、デザイン、素材および文書のうち、
+本プロジェクトの著作権者が権利を有するもの（以下「対象物」）に適用します。
+著作権者は、対象物に関するすべての権利を留保します。
+
+著作権者が公開したサイトでは、提供されている機能を通常の方法で利用できます。
+個人の非商用利用のために、自分の端末上で対象物を複製・改変し、改変版を使用できます。
+この許可の条件は、改変版の全部または一部をどこにもアップロードせず、第三者にも
+提供せず、著作権表示と本条件を保持することです。アップロード先には、非公開の
+リポジトリや個人用クラウドストレージも含まれます。
+
+別の作品を制作する際は、本プロジェクトのアイデアや機能を参考にできます。
+その場合、コード、デザイン、素材、文章は自分で制作してください。
+
+禁止事項（上記で許可した利用を除く）
+
+・対象物の改変、翻訳、翻案、または対象物の一部でも流用した派生作品の作成
+・複製、転載、配布、再配布、販売、貸与、または第三者への利用許諾
+・別のウェブサイトやリポジトリでの公開、ミラーサイトの運営、または公衆送信
+・他の製品やサービスへの組み込み、素材の流用、その他の商用利用
+・著作権表示または本条件の削除・改変
+
+上記は例示です。明示的に許可した範囲を超えて、著作権者の許諾を要する方法で
+対象物を利用することを禁じます。法令により許諾なく行える行為はこの限りではありません。
+第三者が権利を有するライブラリや素材には、それぞれの利用条件が適用されます。
+
+
+EN
+
+Vtuber Generator Terms of Use
+
+These terms apply to the project's source code, designs, assets, and documentation
+in which the project's copyright holder owns the copyright (the "Materials").
+The copyright holder reserves all rights in the Materials.
+
+You may use the features provided on the copyright holder's website in the ordinary
+way. For personal, noncommercial use, you may copy and modify the Materials on
+your own device and use the modified version there. You must keep the copyright
+notices and these terms intact. You must not upload any part of the modified
+version anywhere, including to private repositories or personal cloud storage,
+or provide any part of it to a third party.
+
+You may use the project's ideas and features as a reference when creating a
+separate work. In that case, create your own code, designs, assets, and text.
+
+Prohibited uses (except as permitted above)
+
+- Modifying, translating, or adapting the Materials, or creating derivative works
+  that reuse any part of the Materials
+- Copying, republishing, distributing, redistributing, selling, or lending the
+  Materials, or licensing them to third parties
+- Publishing the Materials on another website or in another repository, operating
+  a mirror site, or transmitting the Materials to the public
+- Incorporating the Materials into other products or services, reusing project
+  assets, or making any other commercial use of the Materials
+- Removing or altering copyright notices or these terms
+
+These examples are not exhaustive. Any use that requires the copyright holder's
+permission is prohibited unless expressly authorized. These terms do not restrict
+acts that applicable law permits without the copyright holder's permission.
+Third-party libraries and assets are subject to their respective terms.
